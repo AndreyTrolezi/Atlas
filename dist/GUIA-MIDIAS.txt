@@ -1,0 +1,26 @@
+COMO ADICIONAR VÍDEOS E FOTOS AO ATLAS
+
+Abra media.js. Cada religião tem seu próprio bloco: hinduismo, cristianismo, islamismo, judaismo, budismo, umbanda e candomble.
+
+VÍDEOS — basta colar links entre aspas na lista videos:
+"videos": [
+  "COLE_AQUI_O_LINK_DO_YOUTUBE",
+  "COLE_AQUI_OUTRO_LINK"
+],
+
+Os links precisam apontar para vídeos, não canais ou playlists. São aceitos youtube.com/watch?v=..., youtu.be/..., shorts e live. O site cria a miniatura e abre o vídeo no YouTube em outra aba. Links vazios ou inválidos não viram cartões.
+
+Para um título personalizado, use objetos no lugar dos links:
+"videos": [
+  { "url": "COLE_AQUI_O_LINK", "title": "História e cultura", "description": "Uma breve apresentação." }
+],
+
+FOTOS — adicione objetos à lista images:
+{ "src": "images/minha-foto.jpg", "alt": "Descrição da imagem", "caption": "Legenda", "credit": "Nome do autor", "source": "URL da fonte", "license": "Licença", "licenseUrl": "URL da licença" }
+
+Coloque o arquivo na pasta images. Também é possível usar uma URL HTTPS de imagem. Use imagens com permissão e mantenha os créditos. As imagens iniciais foram obtidas do Wikimedia Commons; a fonte e a licença aparecem no site. Exibição em miniatura com recorte visual; o original pode ser visto ao ampliar.
+
+Para publicar alterações, atualize os arquivos do site. Alterar uma cópia baixada não altera automaticamente o Atlas publicado. Se preferir, envie os links e indique a religião neste chat para que eu os adicione ao site.
+
+IMAGENS DOS TÓPICOS
+Edite topic-images.js. Cada religião tem oito imagens na ordem: História, Origem, Curiosidades, Cultura, Crenças principais, Símbolos, Festas e tradições, Influência no mundo. Cada item tem src, caption, credit, license e source. Mantenha os créditos ao substituir as imagens. Uma mesma fotografia pode ilustrar assuntos relacionados.

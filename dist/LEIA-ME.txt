@@ -1,0 +1,21 @@
+ATLAS — um mundo de tradições
+
+Abra index.html no navegador. Mantenha styles.css, app.js e more.js na mesma pasta.
+
+HTML: estrutura da interface.
+CSS: estilos e responsividade.
+JavaScript: conteúdo, símbolos SVG e navegação.
+more.js: textos complementares do botão Ler mais.
+
+Sem dependências externas. Funciona localmente.
+
+Use Tab e Enter para navegar. Na roda, as setas alternam as tradições. Escape fecha os painéis. A interface respeita a preferência por movimento reduzido.
+
+Os textos são introdutórios. Fontes e contexto estão disponíveis na interface. As ilustrações de Umbanda e Candomblé são editoriais e não representam símbolos universais.
+
+Mídias: edite media.js. Instruções em GUIA-MIDIAS.txt. Mantenha também media-ui.js e a pasta images.
+
+CONTEÚDO COMPLEMENTAR
+context.js: contexto, linha do tempo, glossário, perguntas, revisão e fontes por tradição.
+context-ui.js: apresentação e interações dessas seções.
+Os oito tópicos de cada tradição incluem um parágrafo adicional em Ler mais.
