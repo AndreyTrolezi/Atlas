@@ -1,7 +1,13 @@
 // EDITE AQUI: vídeos e imagens de cada religião. Veja GUIA-MIDIAS.txt.
 const atlasMedia = {
   "hinduismo": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QwH29qbERLg",
+        "title": "Simples introdução ao Hinduísmo",
+        "description": "Giridhari Das apresenta uma introdução pela perspectiva de um praticante. Um primeiro contato com uma tradição diversa."
+      }
+    ],
     "images": [
       {
         "src": "images/hinduismo.jpg",
@@ -15,7 +21,13 @@ const atlasMedia = {
     ]
   },
   "cristianismo": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=9cX5rF55-5g",
+        "title": "Cristianismo: história e ideias centrais",
+        "description": "Leandro Karnal apresenta Jesus, as ideias centrais e as principais subdivisões do Cristianismo em uma abordagem histórica."
+      }
+    ],
     "images": [
       {
         "src": "images/cristianismo.jpg",
@@ -29,7 +41,13 @@ const atlasMedia = {
     ]
   },
   "islamismo": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=djYCP94RDwE",
+        "title": "Como funciona o Islamismo?",
+        "description": "O canal Plano Piloto apresenta a origem do Islã, o Alcorão e os cinco pilares, além de distinguir termos frequentemente confundidos."
+      }
+    ],
     "images": [
       {
         "src": "images/islamismo.jpg",
@@ -43,7 +61,13 @@ const atlasMedia = {
     ]
   },
   "judaismo": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=wBB1OhBK_-c",
+        "title": "Judaísmo: uma introdução com Leandro Karnal",
+        "description": "Uma apresentação histórica da tradição judaica, com perguntas sobre religião, cultura e identidade."
+      }
+    ],
     "images": [
       {
         "src": "images/judaismo.jpg",
@@ -57,7 +81,13 @@ const atlasMedia = {
     ]
   },
   "budismo": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=U6aujS2BqrA",
+        "title": "O que é Zen Budismo?",
+        "description": "Monja Coen apresenta o Zen, uma das vertentes do Budismo, em vídeo do NAMU. Uma introdução à sua origem e à prática meditativa."
+      }
+    ],
     "images": [
       {
         "src": "images/budismo.jpg",
@@ -71,7 +101,13 @@ const atlasMedia = {
     ]
   },
   "umbanda": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=nwZ9wYxcsM0",
+        "title": "Umbanda: introdução e história",
+        "description": "O canal Conhecimentos da Humanidade apresenta a formação da Umbanda. Um ponto de partida para conhecer essa tradição brasileira."
+      }
+    ],
     "images": [
       {
         "src": "images/umbanda.jpg",
@@ -85,7 +121,13 @@ const atlasMedia = {
     ]
   },
   "candomble": {
-    "videos": [],
+    "videos": [
+      {
+        "url": "https://www.youtube.com/watch?v=QkMwvxLKdJE",
+        "title": "O que é e como surgiu o Candomblé no Brasil?",
+        "description": "O canal Candomblé: Pra falar de fé aborda a formação da religião no Brasil e suas relações com os cultos africanos."
+      }
+    ],
     "images": [
       {
         "src": "images/candomble.jpg",
